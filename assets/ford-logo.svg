@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 130">
+  <ellipse cx="160" cy="65" rx="152" ry="57" fill="#003478"/>
+  <ellipse cx="160" cy="65" rx="142" ry="48" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <text x="160" y="84" text-anchor="middle" fill="#ffffff" font-size="68" font-family="Georgia, serif" font-style="italic" font-weight="700">Ford</text>
+</svg>
