@@ -45,7 +45,7 @@ main {
     width: 100%;
     max-width: 850px;
     margin: 10px auto;
-    padding: 0 10px;
+    padding: 0 10px 20px;
     flex: 1;
     text-align: center;
 }
@@ -56,13 +56,17 @@ main {
     display: block;
 }
 
-main p {
-    margin: 5px 0 0;
-    font-size: 13px;
+h1 {
+    margin: 12px 0 8px;
+    color: #003478;
+    font-size: 24px;
 }
 
-main p a {
-    color: #003478;
+main p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 1.5;
 }
 
 footer {
@@ -108,12 +112,16 @@ footer a {
 
     main {
         margin-top: 0;
-        padding: 0;
+        padding: 0 0 20px;
+    }
+
+    h1 {
+        font-size: 20px;
     }
 
     main p {
-        padding: 0 10px;
-        font-size: 12px;
+        padding: 0 15px;
+        font-size: 13px;
     }
 
     footer {
