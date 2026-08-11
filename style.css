@@ -182,3 +182,25 @@ footer a:hover {
         width: 100%;
     }
 }
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    text-align: center;
+}
+
+button {
+    margin: 15px 0;
+    padding: 8px 20px;
+    color: white;
+    background: #003478;
+    border: 0;
+    cursor: pointer;
+}
